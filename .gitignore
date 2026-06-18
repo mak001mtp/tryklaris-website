@@ -1,0 +1,13 @@
+# Vercel
+.vercel
+
+# Claude
+.claude
+
+# macOS
+.DS_Store
+
+# Logs / editor
+*.log
+.idea/
+.vscode/
